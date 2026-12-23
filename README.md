@@ -9,6 +9,6 @@
 | 4 | [-](./lab4/README.md) |
 | 5 | [-](./lab5/README.md) |
 | 6 | [Отчет](./lab6/README.md) |
-| 7 | [-](./lab7/README.md) |
+| 7 | [Отчет](./lab7/README.md) |
 | 8 | [-](./lab8/README.md) |
 | 9 | [-](./lab9/README.md) |
